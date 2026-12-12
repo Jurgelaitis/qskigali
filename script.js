@@ -27,9 +27,9 @@ const copy = {
     paymentInvoiceNote: "Request an invoice first. The council will confirm the details and payment options before you pay.",
     checkoutHandoff: "Choose the final amount, currency and any available project reference on the provider's page. The selections on this form are not sent to the provider.",
     checkoutContinue: "Continue to secure checkout",
-    metaTitle: "QS Impact Kigali Council | Youth-Led Sustainable Development in Rwanda",
+    metaTitle: "QS Impact Kigali Council | Youth-Led Action in Rwanda",
     metaDescription:
-      "QS Impact Kigali Council is a youth-led organization in Kigali, Rwanda advancing climate action, education, the KOMEZA WIGE INITIATIVE, safer communities, partnerships, and verified donation support.",
+      "QS Impact Kigali Council supports youth-led climate action, tree planting and education in Rwanda. Explore our programs, leadership and partnership opportunities.",
     skipLink: "Skip to content",
     menuToggle: "Open navigation menu",
     mainNav: "Main navigation",
